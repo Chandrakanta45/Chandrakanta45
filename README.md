@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Black and Orange Modern Content Creation LinkedIn Banner.png" alt="Banner" width="100%" />
+  <img src="Chandrakanta-Photo.jpeg" alt="Banner" width="100%" />
 </p>
 <h1 align="center">Hi 👋, I'm Chandrakanta Parida</h1>
 🎯 A passionate *Data Analyst* from India  
